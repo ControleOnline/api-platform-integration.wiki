@@ -49,6 +49,12 @@ Home base da wiki tecnica do submodulo `api-platform-integration`.
 
 Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
 
+## Documentação técnica
+
+### Integrações OAuth
+
+* [LinkedIn OAuth multi-tenant (Fase B)](LinkedIn-OAuth-multi-tenant)
+
 ## README migrado do repositorio
 
 - [README](README)
