@@ -62,3 +62,7 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ## README migrado do repositorio
 
 - [README](README)
+
+## Páginas
+
+- [IA responde por áudio](IA-responde-por-audio) — voz da IA no WhatsApp (api-whisper `/speak`).

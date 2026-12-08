@@ -4,4 +4,5 @@
 * [Template de submódulo](Template-Home-Submodulo)
 * [Documentação para clientes](https://ajuda.controleonline.com/)
 * [LinkedIn OAuth multi-tenant](LinkedIn-OAuth-multi-tenant)
+* [IA responde por áudio](IA-responde-por-audio)
 * [README](README)
